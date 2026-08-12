@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Brew & Bloom Café — specialty coffee, artisan pastries and a warm, welcoming atmosphere. Visit us today.">
+  <title>Brew & Bloom Café | Specialty Coffee & Artisan Pastries</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>☕</text></svg>">
+</head>
+<body>
+
+  <!-- ===== Header / Nav ===== -->
+  <header class="site-header" id="header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a href="#home" class="logo">
+        <span class="logo-mark" aria-hidden="true">☕</span>
+        <span class="logo-text">Brew <em>&amp;</em> Bloom</span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#menu" class="nav-link">Menu</a></li>
+        <li><a href="#offers" class="nav-link">Offers</a></li>
+        <li><a href="#gallery" class="nav-link">Gallery</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+        <li><a href="#contact" class="btn btn-nav">Find Us</a></li>
+      </ul>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <!-- ===== Hero ===== -->
+  <section class="hero" id="home">
+    <div class="hero-overlay"></div>
+    <div class="hero-content container">
+      <span class="hero-eyebrow reveal">EST. 2016 · SPECIALTY COFFEE</span>
+      <h1 class="hero-title reveal">
+        Brew &amp; <span class="accent-italic">Bloom</span>
+      </h1>
+      <p class="hero-tagline reveal">Where slow mornings meet great coffee. Small-batch roasts, seasonal blooms and pastries baked fresh every morning.</p>
+      <div class="hero-actions reveal">
+        <a href="#menu" class="btn btn-gold">Explore the Menu</a>
+        <a href="#contact" class="btn btn-outline">Visit Us</a>
+      </div>
+    </div>
+    <a href="#about" class="scroll-hint" aria-label="Scroll down">
+      <span></span>
+    </a>
+  </section>
+
+  <!-- ===== About ===== -->
+  <section class="section about" id="about">
+    <div class="container about-grid">
+      <div class="about-media reveal">
+        <div class="about-img-frame">
+          <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80" alt="Barista pouring latte art in the café" loading="lazy">
+        </div>
+        <div class="about-badge">
+          <strong>8+</strong>
+          <span>Years of Craft</span>
+        </div>
+      </div>
+      <div class="about-text">
+        <span class="section-eyebrow reveal">ABOUT US</span>
+        <h2 class="section-title reveal">A little shop with a <em>big heart</em></h2>
+        <p class="reveal">Brew &amp; Bloom started as a small corner roastery with one espresso machine and a dream. Today we're a neighbourhood favourite, but our philosophy hasn't changed: source honestly, roast with care, and treat every cup like it matters.</p>
+        <p class="reveal">We partner with local farms for single-origin beans, bake our pastries in-house each morning, and fill the shop with fresh seasonal flowers — because great coffee deserves a beautiful moment around it.</p>
+        <ul class="about-points reveal">
+          <li>Single-origin beans, roasted weekly</li>
+          <li>Plant-based milks &amp; gluten-free bakes</li>
+          <li>Free Wi-Fi &amp; pet-friendly courtyard</li>
+        </ul>
+        <a href="#contact" class="btn btn-dark reveal">Meet the Team</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Menu ===== -->
+  <section class="section menu" id="menu">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="section-eyebrow">OUR MENU</span>
+        <h2 class="section-title">Crafted with <em>intention</em></h2>
+        <p>Everything made in-house, from the espresso pull to the last crumb.</p>
+      </div>
+
+      <div class="menu-tabs reveal" role="tablist" aria-label="Menu categories">
+        <button class="tab-btn active" data-filter="coffee" role="tab" aria-selected="true">Coffee</button>
+        <button class="tab-btn" data-filter="pastries" role="tab" aria-selected="false">Pastries</button>
+        <button class="tab-btn" data-filter="brunch" role="tab" aria-selected="false">Brunch</button>
+        <button class="tab-btn" data-filter="drinks" role="tab" aria-selected="false">Cool Drinks</button>
+      </div>
+
+      <div class="menu-grid" id="menu-grid">
+        <!-- Coffee -->
+        <article class="menu-item" data-category="coffee">
+          <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=400&q=70" alt="Flat white" loading="lazy">
+          <div class="menu-body">
+            <div class="menu-head"><h3>Flat White</h3><span class="price">$4.20</span></div>
+            <p>Double ristretto with silky velvety milk.</p>
+          </div>
+        </article>
+        <article class="menu-item" data-category="coffee">
+          <img src="https://images.unsplash.com/photo-1572442388796-11668a67e53d?auto=format&fit=crop&w=400&q=70" alt="Latte art" loading="lazy">
+          <div class="menu-body">
+            <div class="menu-head"><h3>Caffè Latte</h3><span class="price">$4.60</span></div>
+            <p>House blend with steamed milk &amp; rosetta art.</p>
+          </div>
+        </article>
+        <article class="menu-item" data-category="coffee">
+          <img src="https://images.unsplash.com/photo-1510707577719-ae7c14805e3a?auto=format&fit=crop&w=400&q=70" alt="Espresso" loading="lazy">
+          <div class="menu-body">
+            <div class="menu-head"><h3>Espresso</h3><span class="price">$3.20</span></div>
+            <p>Our signature blend — bold, smooth, complex.</p>
+          </div>
+        </article>
+        <article class="menu-item" data-category="coffee">
+          <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=400&q=70" alt="Pour over coffee" loading="lazy">
+          <div class="menu-body">
+            <div class="menu-head"><h3>Pour Over</h3><span class="price">$5.20</span></div>
+            <p>Single-origin, brewed slowly, served hot.</p>
+          </div>
+        </article>
+
+        <!-- Pastries -->
+        <article class="menu-item" data-category="pastries">
+          <img src="https://images.unsplash.com/photo-1517433670267-08bbd4be890f?auto=format&fit=crop&w=400&q=70" alt="Fresh croissants" loading="lazy">
+          <div class="menu-body">
+            <div class="menu-head"><h3>Butter Croissant</h3><span class="price">$3.80</span></div>
+            <p>Baked golden, flaky and buttery every morning.</p>
+          </div>
+        </article>
+        <article class="menu-item" data-category="pastries">
+          <img src="https://images.unsplash.com/photo-1509365465985-25d11c17e812?auto=format&fit=crop&w=400&q=70" alt="Blueberry muffins" loading="lazy">
+          <div class="menu-body">
+            <div class="menu-head"><h3>Blueberry Muffin</h3><span class="price">$3.50</span></div>
+            <p>Packed with berries, topped with a crumble.</p>
+          </div>
+        </article>
+        <article class="menu-item" data-category="pastries">
+          <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?auto=format&fit=crop&w=400&q=70" alt="Cheesecake slice" loading="lazy">
+          <div class="menu-body">
+            <div class="menu-head"><h3>New York Cheesecake</h3><span class="price">$6.20</span></div>
+            <p>Creamy, tangy, on a buttery biscuit base.</p>
+          </div>
+        </article>
+        <article class="menu-item" data-category="pastries">
+          <img src="https://images.unsplash.com/photo-1497935586351-b67a49e012bf?auto=format&fit=crop&w=400&q=70" alt="Vegan chocolate cake" loading="lazy">
+          <div class="menu-body">
+            <div class="menu-head"><h3>Vegan Chocolate Cake</h3><span class="price">$5.90</span></div>
+            <p>Rich dark chocolate, 100% plant-based.</p>
+          </div>
+        </article>
+
+        <!-- Brunch -->
+        <article class="menu-item" data-category="brunch">
+          <img src="https://images.unsplash.com/photo-1504753793650-d4a2b783c15e?auto=format&fit=crop&w=400&q=70" alt="Avocado toast" loading="lazy">
+          <div class="menu-body">
+            <div class="menu-head"><h3>Avocado Toast</h3><span class="price">$9.80</span></div>
+            <p>Sourdough, smashed avocado, chili flakes.</p>
+          </div>
+        </article>
+        <article class="menu-item" data-category="brunch">
+          <img src="https://images.unsplash.com/photo-1525351484163-7529414344d8?auto=format&fit=crop&w=400&q=70" alt="Eggs benedict" loading="lazy">
+          <div class="menu-body">
+            <div class="menu-head"><h3>Eggs Benedict</h3><span class="price">$11.50</span></div>
+            <p>Poached eggs, hollandaise, toasted brioche.</p>
+          </div>
+        </article>
+        <article class="menu-item" data-category="brunch">
+          <img src="https://images.unsplash.com/photo-1521305916504-4a1121188589?auto=format&fit=crop&w=400&q=70" alt="Granola bowl" loading="lazy">
+          <div class="menu-body">
+            <div class="menu-head"><h3>Granola Bowl</h3><span class="price">$8.40</span></div>
+            <p>Yogurt, honey, fresh fruit &amp; toasted oats.</p>
+          </div>
+        </article>
+        <article class="menu-item" data-category="brunch">
+          <img src="https://images.unsplash.com/photo-1594041680534-e8c8cdebd659?auto=format&fit=crop&w=400&q=70" alt="Pancake stack" loading="lazy">
+          <div class="menu-body">
+            <div class="menu-head"><h3>Ricotta Pancakes</h3><span class="price">$10.90</span></div>
+            <p>Fluffy stack with berry compote &amp; maple.</p>
+          </div>
+        </article>
+
+        <!-- Cool drinks -->
+        <article class="menu-item" data-category="drinks">
+          <img src="https://images.unsplash.com/photo-1556679343-c7306c1976bc?auto=format&fit=crop&w=400&q=70" alt="Iced matcha latte" loading="lazy">
+          <div class="menu-body">
+            <div class="menu-head"><h3>Iced Matcha Latte</h3><span class="price">$5.40</span></div>
+            <p>Ceremonial matcha over cold oat milk.</p>
+          </div>
+        </article>
+        <article class="menu-item" data-category="drinks">
+          <img src="https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format&fit=crop&w=400&q=70" alt="Iced coffee" loading="lazy">
+          <div class="menu-body">
+            <div class="menu-head"><h3>Cold Brew</h3><span class="price">$5.00</span></div>
+            <p>Slow-steeped 18 hours, served over ice.</p>
+          </div>
+        </article>
+        <article class="menu-item" data-category="drinks">
+          <img src="https://images.unsplash.com/photo-1600271886742-f049cd451bba?auto=format&fit=crop&w=400&q=70" alt="Fresh juice" loading="lazy">
+          <div class="menu-body">
+            <div class="menu-head"><h3>Fresh Juice</h3><span class="price">$6.20</span></div>
+            <p>Oranges, carrot &amp; ginger — pressed daily.</p>
+          </div>
+        </article>
+        <article class="menu-item" data-category="drinks">
+          <img src="https://images.unsplash.com/photo-1621263764928-df1444c5e859?auto=format&fit=crop&w=400&q=70" alt="Iced lemonade" loading="lazy">
+          <div class="menu-body">
+            <div class="menu-head"><h3>House Lemonade</h3><span class="price">$4.60</span></div>
+            <p>Elderflower, mint &amp; sparkling water.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Special Offers ===== -->
+  <section class="section offers" id="offers">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="section-eyebrow">SPECIAL OFFERS</span>
+        <h2 class="section-title">Sweet little <em>extras</em></h2>
+      </div>
+      <div class="offers-grid">
+        <div class="offer-card reveal">
+          <span class="offer-tag">TODAY ONLY</span>
+          <h3>Happy Hour Coffee</h3>
+          <p>50% off all hot drinks between <strong>3 – 5 PM</strong> every weekday.</p>
+          <span class="offer-meta">Mon – Fri · 3:00 – 5:00 PM</span>
+        </div>
+        <div class="offer-card reveal">
+          <span class="offer-tag">MONDAYS</span>
+          <h3>Student Morning</h3>
+          <p>Show your student ID before 11 AM for <strong>20% off</strong> the whole menu.</p>
+          <span class="offer-meta">Every Monday · 8:00 – 11:00 AM</span>
+        </div>
+        <div class="offer-card reveal">
+          <span class="offer-tag">LOYALTY</span>
+          <h3>Bloom Points</h3>
+          <p>Collect a stamp on every cup. The <strong>10th drink is on us</strong> — plus a free pastry.</p>
+          <span class="offer-meta">Ask any barista to join</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Gallery ===== -->
+  <section class="section gallery" id="gallery">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="section-eyebrow">GALLERY</span>
+        <h2 class="section-title">Moments we <em>brew</em></h2>
+        <p>A peek inside our little corner of the neighbourhood.</p>
+      </div>
+    </div>
+    <div class="gallery-grid reveal">
+      <button class="gallery-item" data-full="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=1200&q=80" aria-label="View café interior">
+        <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=600&q=70" alt="Café interior" loading="lazy">
+      </button>
+      <button class="gallery-item" data-full="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=1200&q=80" aria-label="View latte art">
+        <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=600&q=70" alt="Latte art" loading="lazy">
+      </button>
+      <button class="gallery-item" data-full="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1200&q=80" aria-label="View coffee cup on table">
+        <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=600&q=70" alt="Coffee cup" loading="lazy">
+      </button>
+      <button class="gallery-item" data-full="https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&w=1200&q=80" aria-label="View barista at work">
+        <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&w=600&q=70" alt="Barista at work" loading="lazy">
+      </button>
+      <button class="gallery-item" data-full="https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?auto=format&fit=crop&w=1200&q=80" aria-label="View pastries display">
+        <img src="https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?auto=format&fit=crop&w=600&q=70" alt="Pastries display" loading="lazy">
+      </button>
+      <button class="gallery-item" data-full="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=1200&q=80" aria-label="View cozy café corner">
+        <img src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=600&q=70" alt="Cozy café corner" loading="lazy">
+      </button>
+    </div>
+  </section>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox-close" id="lightbox-close" aria-label="Close">✕</button>
+    <img src="" alt="Enlarged gallery photo">
+  </div>
+
+  <!-- ===== Contact ===== -->
+  <section class="section contact" id="contact">
+    <div class="container contact-grid">
+      <div class="contact-info">
+        <span class="section-eyebrow reveal">FIND US</span>
+        <h2 class="section-title reveal">Come say <em>hello</em></h2>
+        <p class="reveal">Whether you're after a quiet corner with a book or a table full of friends, there's a seat with your name on it.</p>
+
+        <div class="info-block reveal">
+          <span class="info-icon" aria-hidden="true">📍</span>
+          <div>
+            <h4>Location</h4>
+            <p>128 Maple Street, Riverside District<br>Portland, OR 97209</p>
+          </div>
+        </div>
+
+        <div class="info-block reveal">
+          <span class="info-icon" aria-hidden="true">✉️</span>
+          <div>
+            <h4>Email &amp; Phone</h4>
+            <p><a href="mailto:hello@brewandbloom.cafe">hello@brewandbloom.cafe</a><br><a href="tel:+15035550128">+1 (503) 555-0128</a></p>
+          </div>
+        </div>
+
+        <div class="info-block reveal">
+          <span class="info-icon" aria-hidden="true">🕐</span>
+          <div>
+            <h4>Opening Hours</h4>
+            <ul class="hours">
+              <li><span>Mon – Fri</span><strong>7:00 AM – 7:00 PM</strong></li>
+              <li><span>Saturday</span><strong>8:00 AM – 8:00 PM</strong></li>
+              <li><span>Sunday</span><strong>8:00 AM – 5:00 PM</strong></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <form class="contact-form reveal" id="contact-form" novalidate>
+        <h3>Send us a note</h3>
+        <div class="form-row">
+          <label for="name">Your name</label>
+          <input type="text" id="name" name="name" placeholder="Jane Doe" required>
+        </div>
+        <div class="form-row">
+          <label for="email">Your email</label>
+          <input type="email" id="email" name="email" placeholder="jane@example.com" required>
+        </div>
+        <div class="form-row">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="Booking a table, ordering a cake, or just saying hi…" required></textarea>
+        </div>
+        <button type="submit" class="btn btn-gold btn-block">Send Message</button>
+        <p class="form-status" id="form-status" role="status"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- ===== Footer ===== -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#home" class="logo">
+          <span class="logo-mark" aria-hidden="true">☕</span>
+          <span class="logo-text">Brew <em>&amp;</em> Bloom</span>
+        </a>
+        <p>Specialty coffee, artisan pastries and a little bit of bloom — brewed fresh daily.</p>
+        <div class="socials">
+          <a href="#" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          </a>
+          <a href="#" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z"/></svg>
+          </a>
+          <a href="#" aria-label="X (Twitter)">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          </a>
+          <a href="#" aria-label="TikTok">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64c.298-.002.595.042.88.13V9.4a6.33 6.33 0 0 0-1-.08A6.34 6.34 0 0 0 5.02 21.6a6.34 6.34 0 0 0 10.5-4.45v-6.6a8.16 8.16 0 0 0 4.07 1.07z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#menu">Our Menu</a></li>
+          <li><a href="#offers">Special Offers</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Visit</h4>
+        <ul>
+          <li>128 Maple Street, Portland</li>
+          <li>Mon – Fri: 7 AM – 7 PM</li>
+          <li>Sat: 8 AM – 8 PM</li>
+          <li>Sun: 8 AM – 5 PM</li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Newsletter</h4>
+        <p>New roasts &amp; offers, straight to your inbox.</p>
+        <form class="newsletter-form" id="newsletter-form">
+          <input type="email" placeholder="Your email" aria-label="Email address" required>
+          <button type="submit" aria-label="Subscribe">→</button>
+        </form>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>© <span id="year"></span> Brew &amp; Bloom Café. All rights reserved.</p>
+        <p>Brewed with <span aria-hidden="true">❤</span> in Portland.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
